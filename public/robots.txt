@@ -1,27 +1,3 @@
-# robots.txt for ajaynxt.com and demo.ajaynxt.com
 User-agent: *
 Allow: /
-Allow: /assets/
-Allow: /index.html
-Allow: /favicon.svg
-
-# Targeted Crawlers
-User-agent: Googlebot
-Allow: /
-
-User-agent: Googlebot-Image
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-# Canonical Host
-Host: https://ajaynxt.com
-
-# XML Sitemaps
-Sitemap: https://ajaynxt.com/sitemap.xml
 Sitemap: https://demo.ajaynxt.com/sitemap.xml
-Sitemap: https://ajaynxt.github.io/cyberpunk-hero/sitemap.xml
